@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachTaiKhoan nhaSach="HAEGIN" capNhatLuc="2026-11-25T19:12:33">
+  <TaiKhoan maNhanVien="NV01" tenDangNhap="admin" vaiTro="Admin" hoatDong="true" ngayTao="2026-05-25T19:12:32">
+    <MatKhauHash>170E6E9BEF4E6E5AB5E795D6B8AA047C6C97CF676482D660EB206658C2938AA6</MatKhauHash>
+    <HoTen>Nguyễn Minh Quân</HoTen>
+    <DienThoai>0909123456</DienThoai>
+    <Email>admin@haeginbooks.vn</Email>
+  </TaiKhoan>
+  <TaiKhoan maNhanVien="NV02" tenDangNhap="nv01" vaiTro="NhanVien" hoatDong="true" ngayTao="2026-07-25T19:12:33">
+    <MatKhauHash>16E61959709427D067F48BEA73AE5B008095F9669D35CC4121F9DD1243B4C84A</MatKhauHash>
+    <HoTen>Trần Thảo Vy</HoTen>
+    <DienThoai>0912345678</DienThoai>
+    <Email>vy.tran@haeginbooks.vn</Email>
+  </TaiKhoan>
+  <TaiKhoan maNhanVien="NV03" tenDangNhap="nv02" vaiTro="NhanVien" hoatDong="true" ngayTao="2026-09-25T19:12:33">
+    <MatKhauHash>16E61959709427D067F48BEA73AE5B008095F9669D35CC4121F9DD1243B4C84A</MatKhauHash>
+    <HoTen>Lê Hoàng Nam</HoTen>
+    <DienThoai>0987654321</DienThoai>
+    <Email>nam.le@haeginbooks.vn</Email>
+  </TaiKhoan>
+</DanhSachTaiKhoan>

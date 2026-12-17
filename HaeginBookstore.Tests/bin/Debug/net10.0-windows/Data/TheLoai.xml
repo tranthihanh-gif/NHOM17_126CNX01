@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachTheLoai nhaSach="HAEGIN" capNhatLuc="2026-11-25T19:12:33">
+  <TheLoai maTheLoai="TL01" hoatDong="true">
+    <TenTheLoai>Văn học Việt Nam</TenTheLoai>
+    <MoTa>Tiểu thuyết, truyện ngắn, tản văn của các tác giả Việt Nam.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL02" hoatDong="true">
+    <TenTheLoai>Văn học nước ngoài</TenTheLoai>
+    <MoTa>Tác phẩm kinh điển và đương đại thế giới.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL03" hoatDong="true">
+    <TenTheLoai>Kinh tế - Quản trị</TenTheLoai>
+    <MoTa>Sách kinh doanh, đầu tư, marketing và quản trị doanh nghiệp.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL04" hoatDong="true">
+    <TenTheLoai>Kỹ năng sống</TenTheLoai>
+    <MoTa>Phát triển bản thân, tư duy và tâm lý ứng dụng.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL05" hoatDong="true">
+    <TenTheLoai>Công nghệ thông tin</TenTheLoai>
+    <MoTa>Lập trình, khoa học dữ liệu, kiến trúc phần mềm và XML.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL06" hoatDong="true">
+    <TenTheLoai>Thiếu nhi</TenTheLoai>
+    <MoTa>Truyện tranh, sách kiến thức và truyện cổ tích cho trẻ em.</MoTa>
+  </TheLoai>
+  <TheLoai maTheLoai="TL07" hoatDong="true">
+    <TenTheLoai>Khoa học - Lịch sử</TenTheLoai>
+    <MoTa>Khám phá vũ trụ, lịch sử văn minh và khoa học thường thức.</MoTa>
+  </TheLoai>
+</DanhSachTheLoai>

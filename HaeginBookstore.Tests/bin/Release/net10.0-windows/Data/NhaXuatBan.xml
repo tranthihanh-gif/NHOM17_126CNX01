@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachNXB nhaSach="HAEGIN" capNhatLuc="2026-11-25T19:12:33">
+  <NhaXuatBan maNXB="NXB01">
+    <TenNXB>NXB Trẻ</TenNXB>
+    <DienThoai>02839316289</DienThoai>
+    <Email>hopthubandoc@nxbtre.com.vn</Email>
+    <DiaChi>161B Lý Chính Thắng, Quận 3, TP.HCM</DiaChi>
+  </NhaXuatBan>
+  <NhaXuatBan maNXB="NXB02">
+    <TenNXB>NXB Kim Đồng</TenNXB>
+    <DienThoai>02439434730</DienThoai>
+    <Email>info@nxbkimdong.com.vn</Email>
+    <DiaChi>55 Quang Trung, Hai Bà Trưng, Hà Nội</DiaChi>
+  </NhaXuatBan>
+  <NhaXuatBan maNXB="NXB03">
+    <TenNXB>Nhã Nam</TenNXB>
+    <DienThoai>02435146876</DienThoai>
+    <Email>info@nhanam.vn</Email>
+    <DiaChi>59 Đỗ Quang, Cầu Giấy, Hà Nội</DiaChi>
+  </NhaXuatBan>
+  <NhaXuatBan maNXB="NXB04">
+    <TenNXB>NXB Tổng hợp TP.HCM</TenNXB>
+    <DienThoai>02838225340</DienThoai>
+    <Email>tonghop@nxbhcm.com.vn</Email>
+    <DiaChi>62 Nguyễn Thị Minh Khai, Quận 1, TP.HCM</DiaChi>
+  </NhaXuatBan>
+  <NhaXuatBan maNXB="NXB05">
+    <TenNXB>NXB Lao Động</TenNXB>
+    <DienThoai>02438515380</DienThoai>
+    <Email>nxblaodong@yahoo.com</Email>
+    <DiaChi>175 Giảng Võ, Đống Đa, Hà Nội</DiaChi>
+  </NhaXuatBan>
+  <NhaXuatBan maNXB="NXB06">
+    <TenNXB>NXB Thế Giới</TenNXB>
+    <DienThoai>02438253841</DienThoai>
+    <Email>thegioi@hn.vnn.vn</Email>
+    <DiaChi>46 Trần Hưng Đạo, Hoàn Kiếm, Hà Nội</DiaChi>
+  </NhaXuatBan>
+</DanhSachNXB>
