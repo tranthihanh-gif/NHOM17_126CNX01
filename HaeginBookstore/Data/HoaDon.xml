@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachHoaDon nhaSach="HAEGIN" capNhatLuc="2026-12-17T17:06:59">
+  <HoaDon maHoaDon="HD20261119-001" ngayLap="2026-11-19T10:15:00" maKhachHang="KH001" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Nguyễn Ngọc Hân</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>347000</TamTinh>
+    <PhanTramGiam>5</PhanTramGiam>
+    <TienGiam>17350</TienGiam>
+    <TongThanhToan>329650</TongThanhToan>
+    <GhiChu>Khách thành viên Vàng</GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH004" soLuong="2" donGiaBan="79000" giaNhapGoc="52000" thanhTien="158000">
+        <TenSach>Nhà Giả Kim</TenSach>
+      </MucBan>
+      <MucBan maSach="SH008" soLuong="1" donGiaBan="189000" giaNhapGoc="115000" thanhTien="189000">
+        <TenSach>Thói Quen Nguyên Tử (Atomic Habits)</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261120-001" ngayLap="2026-11-20T15:40:00" maKhachHang="KH002" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Thẻ ngân hàng">
+    <TenKhachHang>Trần Quốc Bảo</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>1070000</TamTinh>
+    <PhanTramGiam>10</PhanTramGiam>
+    <TienGiam>107000</TienGiam>
+    <TongThanhToan>963000</TongThanhToan>
+    <GhiChu>Mua sách lập trình cho công ty</GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH012" soLuong="2" donGiaBan="320000" giaNhapGoc="210000" thanhTien="640000">
+        <TenSach>Clean Code - Mã Sạch</TenSach>
+      </MucBan>
+      <MucBan maSach="SH013" soLuong="2" donGiaBan="215000" giaNhapGoc="130000" thanhTien="430000">
+        <TenSach>Lập Trình C# và Công Nghệ XML Thực Chiến</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261121-001" ngayLap="2026-11-21T11:20:00" maKhachHang="KH003" maNhanVien="NV03" trangThai="Completed" phuongThucTT="Tiền mặt">
+    <TenKhachHang>Lê Minh Thư</TenKhachHang>
+    <TenNhanVien>Lê Hoàng Nam</TenNhanVien>
+    <TamTinh>278000</TamTinh>
+    <PhanTramGiam>3</PhanTramGiam>
+    <TienGiam>8340</TienGiam>
+    <TongThanhToan>269660</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH001" soLuong="2" donGiaBan="85000" giaNhapGoc="55000" thanhTien="170000">
+        <TenSach>Cho Tôi Xin Một Vé Đi Tuổi Thơ</TenSach>
+      </MucBan>
+      <MucBan maSach="SH006" soLuong="1" donGiaBan="108000" giaNhapGoc="68000" thanhTien="108000">
+        <TenSach>Cây Cam Ngọt Của Tôi</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261122-001" ngayLap="2026-11-22T16:05:00" maKhachHang="KH004" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Phạm Gia Huy</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>589000</TamTinh>
+    <PhanTramGiam>3</PhanTramGiam>
+    <TienGiam>17670</TienGiam>
+    <TongThanhToan>571330</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH009" soLuong="2" donGiaBan="185000" giaNhapGoc="110000" thanhTien="370000">
+        <TenSach>Tâm Lý Học Về Tiền</TenSach>
+      </MucBan>
+      <MucBan maSach="SH017" soLuong="1" donGiaBan="219000" giaNhapGoc="140000" thanhTien="219000">
+        <TenSach>Sapiens - Lược Sử Loài Người</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261123-001" ngayLap="2026-11-23T13:50:00" maKhachHang="" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Tiền mặt">
+    <TenKhachHang>Khách vãng lai</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>373000</TamTinh>
+    <PhanTramGiam>0</PhanTramGiam>
+    <TienGiam>0</TienGiam>
+    <TongThanhToan>373000</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH015" soLuong="5" donGiaBan="25000" giaNhapGoc="16000" thanhTien="125000">
+        <TenSach>Doraemon - Tuyển Tập Truyện Ngắn Tập 1</TenSach>
+      </MucBan>
+      <MucBan maSach="SH016" soLuong="4" donGiaBan="28000" giaNhapGoc="18000" thanhTien="112000">
+        <TenSach>Thám Tử Lừng Danh Conan Tập 100</TenSach>
+      </MucBan>
+      <MucBan maSach="SH003" soLuong="2" donGiaBan="68000" giaNhapGoc="42000" thanhTien="136000">
+        <TenSach>Dế Mèn Phiêu Lưu Ký</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261124-001" ngayLap="2026-11-24T10:30:00" maKhachHang="KH006" maNhanVien="NV01" trangThai="Completed" phuongThucTT="Thẻ ngân hàng">
+    <TenKhachHang>Đặng Anh Tuấn</TenKhachHang>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TamTinh>630000</TamTinh>
+    <PhanTramGiam>5</PhanTramGiam>
+    <TienGiam>31500</TienGiam>
+    <TongThanhToan>598500</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH014" soLuong="1" donGiaBan="385000" giaNhapGoc="260000" thanhTien="385000">
+        <TenSach>Thiết Kế Hệ Thống Dữ Liệu Quy Mô Lớn</TenSach>
+      </MucBan>
+      <MucBan maSach="SH010" soLuong="1" donGiaBan="245000" giaNhapGoc="165000" thanhTien="245000">
+        <TenSach>Nhà Đầu Tư Thông Minh</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261124-002" ngayLap="2026-11-24T18:10:00" maKhachHang="KH007" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Hoàng Yến Nhi</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>392000</TamTinh>
+    <PhanTramGiam>3</PhanTramGiam>
+    <TienGiam>11760</TienGiam>
+    <TongThanhToan>380240</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH002" soLuong="2" donGiaBan="110000" giaNhapGoc="72000" thanhTien="220000">
+        <TenSach>Mắt Biếc</TenSach>
+      </MucBan>
+      <MucBan maSach="SH007" soLuong="2" donGiaBan="86000" giaNhapGoc="54000" thanhTien="172000">
+        <TenSach>Đắc Nhân Tâm</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261125-001" ngayLap="2026-11-25T09:25:00" maKhachHang="KH001" maNhanVien="NV02" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Nguyễn Ngọc Hân</TenKhachHang>
+    <TenNhanVien>Trần Thảo Vy</TenNhanVien>
+    <TamTinh>457000</TamTinh>
+    <PhanTramGiam>5</PhanTramGiam>
+    <TienGiam>22850</TienGiam>
+    <TongThanhToan>434150</TongThanhToan>
+    <GhiChu>Giao tận nơi nội thành</GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH008" soLuong="2" donGiaBan="189000" giaNhapGoc="115000" thanhTien="378000">
+        <TenSach>Thói Quen Nguyên Tử (Atomic Habits)</TenSach>
+      </MucBan>
+      <MucBan maSach="SH004" soLuong="1" donGiaBan="79000" giaNhapGoc="52000" thanhTien="79000">
+        <TenSach>Nhà Giả Kim</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261125-002" ngayLap="2026-11-25T14:10:00" maKhachHang="KH005" maNhanVien="NV03" trangThai="Completed" phuongThucTT="Tiền mặt">
+    <TenKhachHang>Võ Thị Thanh Trúc</TenKhachHang>
+    <TenNhanVien>Lê Hoàng Nam</TenNhanVien>
+    <TamTinh>301000</TamTinh>
+    <PhanTramGiam>0</PhanTramGiam>
+    <TienGiam>0</TienGiam>
+    <TongThanhToan>301000</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH013" soLuong="1" donGiaBan="215000" giaNhapGoc="130000" thanhTien="215000">
+        <TenSach>Lập Trình C# và Công Nghệ XML Thực Chiến</TenSach>
+      </MucBan>
+      <MucBan maSach="SH007" soLuong="1" donGiaBan="86000" giaNhapGoc="54000" thanhTien="86000">
+        <TenSach>Đắc Nhân Tâm</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261217-001" ngayLap="2026-12-17T16:45:20" maKhachHang="" maNhanVien="NV01" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Khách vãng lai</TenKhachHang>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TamTinh>140000</TamTinh>
+    <PhanTramGiam>3</PhanTramGiam>
+    <TienGiam>4200</TienGiam>
+    <TongThanhToan>135800</TongThanhToan>
+    <GhiChu>ko co</GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH016" soLuong="5" donGiaBan="28000" giaNhapGoc="18000" thanhTien="140000">
+        <TenSach>Thám Tử Lừng Danh Conan Tập 100</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261217-002" ngayLap="2026-12-17T16:54:12" maKhachHang="" maNhanVien="NV01" trangThai="Completed" phuongThucTT="Chuyển khoản">
+    <TenKhachHang>Khách vãng lai</TenKhachHang>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TamTinh>215000</TamTinh>
+    <PhanTramGiam>1</PhanTramGiam>
+    <TienGiam>2150</TienGiam>
+    <TongThanhToan>212850</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH013" soLuong="1" donGiaBan="215000" giaNhapGoc="130000" thanhTien="215000">
+        <TenSach>Lập Trình C# và Công Nghệ XML Thực Chiến</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261217-003" ngayLap="2026-12-17T17:01:18" maKhachHang="" maNhanVien="NV01" trangThai="Completed" phuongThucTT="Tiền mặt">
+    <TenKhachHang>Khách vãng lai</TenKhachHang>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TamTinh>138000</TamTinh>
+    <PhanTramGiam>0</PhanTramGiam>
+    <TienGiam>0</TienGiam>
+    <TongThanhToan>138000</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH002" soLuong="1" donGiaBan="110000" giaNhapGoc="72000" thanhTien="110000">
+        <TenSach>Mắt Biếc</TenSach>
+      </MucBan>
+      <MucBan maSach="SH016" soLuong="1" donGiaBan="28000" giaNhapGoc="18000" thanhTien="28000">
+        <TenSach>Thám Tử Lừng Danh Conan Tập 100</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+  <HoaDon maHoaDon="HD20261217-004" ngayLap="2026-12-17T17:06:59" maKhachHang="" maNhanVien="NV01" trangThai="Completed" phuongThucTT="Tiền mặt">
+    <TenKhachHang>Khách vãng lai</TenKhachHang>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TamTinh>189000</TamTinh>
+    <PhanTramGiam>0</PhanTramGiam>
+    <TienGiam>0</TienGiam>
+    <TongThanhToan>189000</TongThanhToan>
+    <GhiChu></GhiChu>
+    <ChiTietHoaDon>
+      <MucBan maSach="SH002" soLuong="1" donGiaBan="110000" giaNhapGoc="72000" thanhTien="110000">
+        <TenSach>Mắt Biếc</TenSach>
+      </MucBan>
+      <MucBan maSach="SH004" soLuong="1" donGiaBan="79000" giaNhapGoc="52000" thanhTien="79000">
+        <TenSach>Nhà Giả Kim</TenSach>
+      </MucBan>
+    </ChiTietHoaDon>
+  </HoaDon>
+</DanhSachHoaDon>

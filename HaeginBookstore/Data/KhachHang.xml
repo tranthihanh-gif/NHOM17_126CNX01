@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachKhachHang nhaSach="HAEGIN" capNhatLuc="2026-12-17T17:10:30">
+  <KhachHang maKhachHang="KH001" hangThanhVien="Vang" ngayTao="2026-06-25T19:12:33">
+    <HoTen>Nguyễn Ngọc Hân</HoTen>
+    <DienThoai>0903112233</DienThoai>
+    <Email>han.nguyen@gmail.com</Email>
+    <DiaChi>45 Lê Lợi, Quận 1, TP.HCM</DiaChi>
+    <DiemTichLuy>245</DiemTichLuy>
+    <TongChiTieu>2450000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH002" hangThanhVien="KimCuong" ngayTao="2026-03-25T19:12:33">
+    <HoTen>Trần Quốc Bảo</HoTen>
+    <DienThoai>0908445566</DienThoai>
+    <Email>bao.tran@gmail.com</Email>
+    <DiaChi>120 Nguyễn Trãi, Quận 5, TP.HCM</DiaChi>
+    <DiemTichLuy>532</DiemTichLuy>
+    <TongChiTieu>5320000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH003" hangThanhVien="Bac" ngayTao="2026-08-25T19:12:33">
+    <HoTen>Lê Minh Thư</HoTen>
+    <DienThoai>0919778899</DienThoai>
+    <Email>thu.le@outlook.com</Email>
+    <DiaChi>88 Cách Mạng Tháng 8, Quận 3, TP.HCM</DiaChi>
+    <DiemTichLuy>86</DiemTichLuy>
+    <TongChiTieu>860000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH004" hangThanhVien="Bac" ngayTao="2026-09-25T19:12:33">
+    <HoTen>Phạm Gia Huy</HoTen>
+    <DienThoai>0932114477</DienThoai>
+    <Email>huy.pham@gmail.com</Email>
+    <DiaChi>215 Phan Xích Long, Phú Nhuận, TP.HCM</DiaChi>
+    <DiemTichLuy>128</DiemTichLuy>
+    <TongChiTieu>1280000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH005" hangThanhVien="Thuong" ngayTao="2026-10-31T19:12:33">
+    <HoTen>Võ Thị Thanh Trúc</HoTen>
+    <DienThoai>0975336699</DienThoai>
+    <Email>truc.vo@gmail.com</Email>
+    <DiaChi>19 Võ Văn Ngân, Thủ Đức, TP.HCM</DiaChi>
+    <DiemTichLuy>34</DiemTichLuy>
+    <TongChiTieu>340000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH006" hangThanhVien="Vang" ngayTao="2026-07-25T19:12:33">
+    <HoTen>Đặng Anh Tuấn</HoTen>
+    <DienThoai>0964228811</DienThoai>
+    <Email>tuan.dang@company.vn</Email>
+    <DiaChi>302 Điện Biên Phủ, Bình Thạnh, TP.HCM</DiaChi>
+    <DiemTichLuy>215</DiemTichLuy>
+    <TongChiTieu>2150000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH007" hangThanhVien="Bac" ngayTao="2026-11-07T19:12:33">
+    <HoTen>Hoàng Yến Nhi</HoTen>
+    <DienThoai>0945667788</DienThoai>
+    <Email>nhi.hoang@gmail.com</Email>
+    <DiaChi>77 Sư Vạn Hạnh, Quận 10, TP.HCM</DiaChi>
+    <DiemTichLuy>62</DiemTichLuy>
+    <TongChiTieu>620000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH008" hangThanhVien="Thuong" ngayTao="2026-11-15T19:12:33">
+    <HoTen>Bùi Đức Thịnh</HoTen>
+    <DienThoai>0981990022</DienThoai>
+    <Email>thinh.bui@gmail.com</Email>
+    <DiaChi>54 Nguyễn Hữu Thọ, Quận 7, TP.HCM</DiaChi>
+    <DiemTichLuy>18</DiemTichLuy>
+    <TongChiTieu>180000</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH009" hangThanhVien="Thuong" ngayTao="2026-12-17T17:05:09">
+    <HoTen>Đặng Thị Hương Trà</HoTen>
+    <DienThoai>0762523141</DienThoai>
+    <Email>dtht@gmail.com</Email>
+    <DiaChi>442/20/3 hoàng diệu</DiaChi>
+    <DiemTichLuy>0</DiemTichLuy>
+    <TongChiTieu>0</TongChiTieu>
+  </KhachHang>
+  <KhachHang maKhachHang="KH010" hangThanhVien="Thuong" ngayTao="2026-12-17T17:10:30">
+    <HoTen>Đặng Thị Hương Trà</HoTen>
+    <DienThoai>0987658139</DienThoai>
+    <Email>jsahfoieaf@gmai.com</Email>
+    <DiaChi>442/20 hoàng diệu</DiaChi>
+    <DiemTichLuy>0</DiemTichLuy>
+    <TongChiTieu>0</TongChiTieu>
+  </KhachHang>
+</DanhSachKhachHang>
