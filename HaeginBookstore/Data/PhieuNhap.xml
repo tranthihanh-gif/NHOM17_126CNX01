@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachPhieuNhap nhaSach="HAEGIN" capNhatLuc="2026-12-17T17:09:44">
+  <PhieuNhap maPhieuNhap="PN20261113-001" ngayNhap="2026-11-13T09:30:00" maNXB="NXB01" maNhanVien="NV03">
+    <TenNXB>NXB Trẻ</TenNXB>
+    <TenNhanVien>Lê Hoàng Nam</TenNhanVien>
+    <TongTienNhap>4340000</TongTienNhap>
+    <GhiChu>Nhập bổ sung sách Nguyễn Nhật Ánh và sách quản trị</GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH001" soLuong="30" donGiaNhap="55000" thanhTien="1650000">
+        <TenSach>Cho Tôi Xin Một Vé Đi Tuổi Thơ</TenSach>
+      </MucNhap>
+      <MucNhap maSach="SH002" soLuong="20" donGiaNhap="72000" thanhTien="1440000">
+        <TenSach>Mắt Biếc</TenSach>
+      </MucNhap>
+      <MucNhap maSach="SH011" soLuong="10" donGiaNhap="125000" thanhTien="1250000">
+        <TenSach>Từ Tốt Đến Vĩ Đại</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+  <PhieuNhap maPhieuNhap="PN20261118-001" ngayNhap="2026-11-18T14:15:00" maNXB="NXB03" maNhanVien="NV03">
+    <TenNXB>Nhã Nam</TenNXB>
+    <TenNhanVien>Lê Hoàng Nam</TenNhanVien>
+    <TongTienNhap>3505000</TongTienNhap>
+    <GhiChu>Nhập lô văn học nước ngoài bán chạy</GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH004" soLuong="40" donGiaNhap="52000" thanhTien="2080000">
+        <TenSach>Nhà Giả Kim</TenSach>
+      </MucNhap>
+      <MucNhap maSach="SH005" soLuong="15" donGiaNhap="95000" thanhTien="1425000">
+        <TenSach>Rừng Na Uy</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+  <PhieuNhap maPhieuNhap="PN20261122-001" ngayNhap="2026-11-22T10:00:00" maNXB="NXB05" maNhanVien="NV01">
+    <TenNXB>NXB Lao Động</TenNXB>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TongTienNhap>4170000</TongTienNhap>
+    <GhiChu>Nhập sách lập trình và tài chính</GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH009" soLuong="15" donGiaNhap="110000" thanhTien="1650000">
+        <TenSach>Tâm Lý Học Về Tiền</TenSach>
+      </MucNhap>
+      <MucNhap maSach="SH012" soLuong="12" donGiaNhap="210000" thanhTien="2520000">
+        <TenSach>Clean Code - Mã Sạch</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+  <PhieuNhap maPhieuNhap="PN20261208-001" ngayNhap="2026-12-08T17:46:16" maNXB="NXB01" maNhanVien="NV01">
+    <TenNXB>NXB Trẻ</TenNXB>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TongTienNhap>1050000</TongTienNhap>
+    <GhiChu></GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH018" soLuong="10" donGiaNhap="105000" thanhTien="1050000">
+        <TenSach>Vũ Trụ Trong Vỏ Hạt Dẻ</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+  <PhieuNhap maPhieuNhap="PN20261217-001" ngayNhap="2026-12-17T17:04:07" maNXB="NXB01" maNhanVien="NV01">
+    <TenNXB>NXB Trẻ</TenNXB>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TongTienNhap>1050000</TongTienNhap>
+    <GhiChu></GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH018" soLuong="10" donGiaNhap="105000" thanhTien="1050000">
+        <TenSach>Vũ Trụ Trong Vỏ Hạt Dẻ</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+  <PhieuNhap maPhieuNhap="PN20261217-002" ngayNhap="2026-12-17T17:09:44" maNXB="NXB01" maNhanVien="NV01">
+    <TenNXB>NXB Trẻ</TenNXB>
+    <TenNhanVien>Nguyễn Minh Quân</TenNhanVien>
+    <TongTienNhap>270000</TongTienNhap>
+    <GhiChu></GhiChu>
+    <ChiTietPhieuNhap>
+      <MucNhap maSach="SH007" soLuong="5" donGiaNhap="54000" thanhTien="270000">
+        <TenSach>Đắc Nhân Tâm</TenSach>
+      </MucNhap>
+    </ChiTietPhieuNhap>
+  </PhieuNhap>
+</DanhSachPhieuNhap>

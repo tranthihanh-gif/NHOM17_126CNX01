@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachSach nhaSach="HAEGIN" capNhatLuc="2026-12-17T17:09:44">
+  <Sach maSach="SH001" isbn="978-604-1-19001-2" maTacGia="TG01" maTheLoai="TL01" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Cho Tôi Xin Một Vé Đi Tuổi Thơ</TenSach>
+    <NamXuatBan>2022</NamXuatBan>
+    <GiaNhap>55000</GiaNhap>
+    <GiaBan>85000</GiaBan>
+    <SoLuongTon>42</SoLuongTon>
+    <TonToiThieu>8</TonToiThieu>
+    <KeSach>Kệ A1</KeSach>
+    <MoTa>Tác phẩm nổi tiếng gợi nhớ ký ức tuổi thơ trong trẻo.</MoTa>
+  </Sach>
+  <Sach maSach="SH002" isbn="978-604-1-19002-9" maTacGia="TG01" maTheLoai="TL01" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Mắt Biếc</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>72000</GiaNhap>
+    <GiaBan>110000</GiaBan>
+    <SoLuongTon>26</SoLuongTon>
+    <TonToiThieu>6</TonToiThieu>
+    <KeSach>Kệ A1</KeSach>
+    <MoTa>Câu chuyện tình đơn phương sâu lắng giữa Ngạn và Hà Lan.</MoTa>
+  </Sach>
+  <Sach maSach="SH003" isbn="978-604-1-19003-6" maTacGia="TG02" maTheLoai="TL06" maNXB="NXB02" trangThai="DangBan">
+    <TenSach>Dế Mèn Phiêu Lưu Ký</TenSach>
+    <NamXuatBan>2021</NamXuatBan>
+    <GiaNhap>42000</GiaNhap>
+    <GiaBan>68000</GiaBan>
+    <SoLuongTon>35</SoLuongTon>
+    <TonToiThieu>10</TonToiThieu>
+    <KeSach>Kệ F1</KeSach>
+    <MoTa>Tác phẩm thiếu nhi kinh điển của văn học Việt Nam.</MoTa>
+  </Sach>
+  <Sach maSach="SH004" isbn="978-604-3-22011-4" maTacGia="TG03" maTheLoai="TL02" maNXB="NXB03" trangThai="DangBan">
+    <TenSach>Nhà Giả Kim</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>52000</GiaNhap>
+    <GiaBan>79000</GiaBan>
+    <SoLuongTon>49</SoLuongTon>
+    <TonToiThieu>10</TonToiThieu>
+    <KeSach>Kệ B1</KeSach>
+    <MoTa>Hành trình theo đuổi vận mệnh của chàng chăn cừu Santiago.</MoTa>
+  </Sach>
+  <Sach maSach="SH005" isbn="978-604-3-22012-1" maTacGia="TG04" maTheLoai="TL02" maNXB="NXB03" trangThai="DangBan">
+    <TenSach>Rừng Na Uy</TenSach>
+    <NamXuatBan>2022</NamXuatBan>
+    <GiaNhap>95000</GiaNhap>
+    <GiaBan>148000</GiaBan>
+    <SoLuongTon>16</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ B2</KeSach>
+    <MoTa>Tiểu thuyết nổi tiếng khắc họa tuổi trẻ và nỗi cô đơn.</MoTa>
+  </Sach>
+  <Sach maSach="SH006" isbn="978-604-3-22013-8" maTacGia="TG05" maTheLoai="TL02" maNXB="NXB03" trangThai="DangBan">
+    <TenSach>Cây Cam Ngọt Của Tôi</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>68000</GiaNhap>
+    <GiaBan>108000</GiaBan>
+    <SoLuongTon>4</SoLuongTon>
+    <TonToiThieu>8</TonToiThieu>
+    <KeSach>Kệ B1</KeSach>
+    <MoTa>Câu chuyện xúc động về cậu bé Zezé giàu trí tưởng tượng.</MoTa>
+  </Sach>
+  <Sach maSach="SH007" isbn="978-604-5-88001-1" maTacGia="TG06" maTheLoai="TL04" maNXB="NXB04" trangThai="DangBan">
+    <TenSach>Đắc Nhân Tâm</TenSach>
+    <NamXuatBan>2024</NamXuatBan>
+    <GiaNhap>54000</GiaNhap>
+    <GiaBan>86000</GiaBan>
+    <SoLuongTon>65</SoLuongTon>
+    <TonToiThieu>12</TonToiThieu>
+    <KeSach>Kệ D1</KeSach>
+    <MoTa>Nghệ thuật giao tiếp và thu phục lòng người.</MoTa>
+  </Sach>
+  <Sach maSach="SH008" isbn="978-604-5-88002-8" maTacGia="TG07" maTheLoai="TL04" maNXB="NXB06" trangThai="DangBan">
+    <TenSach>Thói Quen Nguyên Tử (Atomic Habits)</TenSach>
+    <NamXuatBan>2024</NamXuatBan>
+    <GiaNhap>115000</GiaNhap>
+    <GiaBan>189000</GiaBan>
+    <SoLuongTon>24</SoLuongTon>
+    <TonToiThieu>6</TonToiThieu>
+    <KeSach>Kệ D2</KeSach>
+    <MoTa>Phương pháp xây dựng thói quen tốt từ những thay đổi nhỏ.</MoTa>
+  </Sach>
+  <Sach maSach="SH009" isbn="978-604-7-51001-5" maTacGia="TG08" maTheLoai="TL03" maNXB="NXB05" trangThai="DangBan">
+    <TenSach>Tâm Lý Học Về Tiền</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>110000</GiaNhap>
+    <GiaBan>185000</GiaBan>
+    <SoLuongTon>19</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ C1</KeSach>
+    <MoTa>Những bài học vượt thời gian về tài chính cá nhân và đầu tư.</MoTa>
+  </Sach>
+  <Sach maSach="SH010" isbn="978-604-7-51002-2" maTacGia="TG09" maTheLoai="TL03" maNXB="NXB06" trangThai="DangBan">
+    <TenSach>Nhà Đầu Tư Thông Minh</TenSach>
+    <NamXuatBan>2022</NamXuatBan>
+    <GiaNhap>165000</GiaNhap>
+    <GiaBan>245000</GiaBan>
+    <SoLuongTon>3</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ C2</KeSach>
+    <MoTa>Cẩm nang kinh điển về đầu tư giá trị.</MoTa>
+  </Sach>
+  <Sach maSach="SH011" isbn="978-604-7-51003-9" maTacGia="TG10" maTheLoai="TL03" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Từ Tốt Đến Vĩ Đại</TenSach>
+    <NamXuatBan>2022</NamXuatBan>
+    <GiaNhap>125000</GiaNhap>
+    <GiaBan>195000</GiaBan>
+    <SoLuongTon>15</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ C1</KeSach>
+    <MoTa>Nghiên cứu về các doanh nghiệp bứt phá bền vững.</MoTa>
+  </Sach>
+  <Sach maSach="SH012" isbn="978-604-9-11001-7" maTacGia="TG11" maTheLoai="TL05" maNXB="NXB05" trangThai="DangBan">
+    <TenSach>Clean Code - Mã Sạch</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>210000</GiaNhap>
+    <GiaBan>320000</GiaBan>
+    <SoLuongTon>14</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ E1</KeSach>
+    <MoTa>Cẩm nang viết mã nguồn sạch, dễ bảo trì cho lập trình viên.</MoTa>
+  </Sach>
+  <Sach maSach="SH013" isbn="978-604-9-11002-4" maTacGia="TG12" maTheLoai="TL05" maNXB="NXB04" trangThai="DangBan">
+    <TenSach>Lập Trình C# và Công Nghệ XML Thực Chiến</TenSach>
+    <NamXuatBan>2025</NamXuatBan>
+    <GiaNhap>130000</GiaNhap>
+    <GiaBan>215000</GiaBan>
+    <SoLuongTon>21</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ E1</KeSach>
+    <MoTa>Hướng dẫn chi tiết LINQ to XML, XDocument, XPath và WinForms.</MoTa>
+  </Sach>
+  <Sach maSach="SH014" isbn="978-604-9-11003-1" maTacGia="TG13" maTheLoai="TL05" maNXB="NXB06" trangThai="DangBan">
+    <TenSach>Thiết Kế Hệ Thống Dữ Liệu Quy Mô Lớn</TenSach>
+    <NamXuatBan>2024</NamXuatBan>
+    <GiaNhap>260000</GiaNhap>
+    <GiaBan>385000</GiaBan>
+    <SoLuongTon>5</SoLuongTon>
+    <TonToiThieu>6</TonToiThieu>
+    <KeSach>Kệ E2</KeSach>
+    <MoTa>Kiến trúc dữ liệu đáng tin cậy và khả năng mở rộng.</MoTa>
+  </Sach>
+  <Sach maSach="SH015" isbn="978-604-2-33001-8" maTacGia="TG14" maTheLoai="TL06" maNXB="NXB02" trangThai="DangBan">
+    <TenSach>Doraemon - Tuyển Tập Truyện Ngắn Tập 1</TenSach>
+    <NamXuatBan>2024</NamXuatBan>
+    <GiaNhap>16000</GiaNhap>
+    <GiaBan>25000</GiaBan>
+    <SoLuongTon>75</SoLuongTon>
+    <TonToiThieu>15</TonToiThieu>
+    <KeSach>Kệ F2</KeSach>
+    <MoTa>Những câu chuyện hài hước và giàu tình bạn của chú mèo máy.</MoTa>
+  </Sach>
+  <Sach maSach="SH016" isbn="978-604-2-33002-5" maTacGia="TG15" maTheLoai="TL06" maNXB="NXB02" trangThai="DangBan">
+    <TenSach>Thám Tử Lừng Danh Conan Tập 100</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>18000</GiaNhap>
+    <GiaBan>28000</GiaBan>
+    <SoLuongTon>42</SoLuongTon>
+    <TonToiThieu>12</TonToiThieu>
+    <KeSach>Kệ F2</KeSach>
+    <MoTa>Tập đặc biệt đánh dấu cột mốc 100 tập truyện trinh thám.</MoTa>
+  </Sach>
+  <Sach maSach="SH017" isbn="978-604-6-44001-3" maTacGia="TG16" maTheLoai="TL07" maNXB="NXB06" trangThai="DangBan">
+    <TenSach>Sapiens - Lược Sử Loài Người</TenSach>
+    <NamXuatBan>2023</NamXuatBan>
+    <GiaNhap>140000</GiaNhap>
+    <GiaBan>219000</GiaBan>
+    <SoLuongTon>18</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach>Kệ G1</KeSach>
+    <MoTa>Hành trình tiến hóa và hình thành nền văn minh nhân loại.</MoTa>
+  </Sach>
+  <Sach maSach="SH018" isbn="978-604-6-44002-0" maTacGia="TG17" maTheLoai="TL07" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Vũ Trụ Trong Vỏ Hạt Dẻ</TenSach>
+    <NamXuatBan>2022</NamXuatBan>
+    <GiaNhap>105000</GiaNhap>
+    <GiaBan>165000</GiaBan>
+    <SoLuongTon>20</SoLuongTon>
+    <TonToiThieu>4</TonToiThieu>
+    <KeSach>Kệ G1</KeSach>
+    <MoTa>Khám phá vật lý lý thuyết hiện đại bằng ngôn ngữ gần gũi.</MoTa>
+  </Sach>
+  <Sach maSach="SH019" isbn="" maTacGia="TG01" maTheLoai="TL01" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Tôi thấy hoa vàng trên cỏ xanh</TenSach>
+    <NamXuatBan>2026</NamXuatBan>
+    <GiaNhap>50000</GiaNhap>
+    <GiaBan>80000</GiaBan>
+    <SoLuongTon>10</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach></KeSach>
+    <MoTa></MoTa>
+  </Sach>
+  <Sach maSach="SH020" isbn="" maTacGia="TG01" maTheLoai="TL06" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Thám tử Kid</TenSach>
+    <NamXuatBan>2026</NamXuatBan>
+    <GiaNhap>50000</GiaNhap>
+    <GiaBan>80000</GiaBan>
+    <SoLuongTon>10</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach></KeSach>
+    <MoTa></MoTa>
+  </Sach>
+  <Sach maSach="SH021" isbn="" maTacGia="TG06" maTheLoai="TL06" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Dược sư tự sự</TenSach>
+    <NamXuatBan>2026</NamXuatBan>
+    <GiaNhap>50000</GiaNhap>
+    <GiaBan>80000</GiaBan>
+    <SoLuongTon>10</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach></KeSach>
+    <MoTa></MoTa>
+  </Sach>
+  <Sach maSach="SH022" isbn="" maTacGia="TG09" maTheLoai="TL02" maNXB="NXB01" trangThai="DangBan">
+    <TenSach>Vùng biển đen</TenSach>
+    <NamXuatBan>2026</NamXuatBan>
+    <GiaNhap>50000</GiaNhap>
+    <GiaBan>80000</GiaBan>
+    <SoLuongTon>10</SoLuongTon>
+    <TonToiThieu>5</TonToiThieu>
+    <KeSach></KeSach>
+    <MoTa></MoTa>
+  </Sach>
+</DanhSachSach>

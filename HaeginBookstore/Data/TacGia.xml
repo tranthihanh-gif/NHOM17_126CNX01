@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DanhSachTacGia nhaSach="HAEGIN" capNhatLuc="2026-12-17T17:08:43">
+  <TacGia maTacGia="TG01">
+    <TenTacGia>Nguyễn Nhật Ánh</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>1955</NamSinh>
+    <TieuSu>Nhà văn Việt Nam nổi tiếng với nhiều tác phẩm viết cho tuổi mới lớn.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG02">
+    <TenTacGia>Tô Hoài</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>1920</NamSinh>
+    <TieuSu>Nhà văn lớn của văn học hiện đại Việt Nam, tác giả Dế Mèn Phiêu Lưu Ký.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG03">
+    <TenTacGia>Paulo Coelho</TenTacGia>
+    <QuocTich>Brazil</QuocTich>
+    <NamSinh>1947</NamSinh>
+    <TieuSu>Tiểu thuyết gia người Brazil nổi tiếng toàn cầu với tác phẩm Nhà Giả Kim.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG04">
+    <TenTacGia>Haruki Murakami</TenTacGia>
+    <QuocTich>Nhật Bản</QuocTich>
+    <NamSinh>1949</NamSinh>
+    <TieuSu>Nhà văn đương đại hàng đầu Nhật Bản với phong cách hiện thực huyền ảo.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG05">
+    <TenTacGia>José Mauro de Vasconcelos</TenTacGia>
+    <QuocTich>Brazil</QuocTich>
+    <NamSinh>1920</NamSinh>
+    <TieuSu>Tác giả tiểu thuyết kinh điển Cây Cam Ngọt Của Tôi.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG06">
+    <TenTacGia>Dale Carnegie</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1888</NamSinh>
+    <TieuSu>Nhà văn và diễn giả nổi tiếng về nghệ thuật giao tiếp và phát triển bản thân.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG07">
+    <TenTacGia>James Clear</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1986</NamSinh>
+    <TieuSu>Chuyên gia về xây dựng thói quen và cải thiện hiệu suất cá nhân.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG08">
+    <TenTacGia>Morgan Housel</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1984</NamSinh>
+    <TieuSu>Tác giả chuyên về tài chính hành vi và quản trị tài sản cá nhân.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG09">
+    <TenTacGia>Benjamin Graham</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1894</NamSinh>
+    <TieuSu>Cha đẻ của trường phái đầu tư giá trị hiện đại.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG10">
+    <TenTacGia>Jim Collins</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1958</NamSinh>
+    <TieuSu>Nhà nghiên cứu quản trị doanh nghiệp và tác giả Từ Tốt Đến Vĩ Đại.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG11">
+    <TenTacGia>Robert C. Martin</TenTacGia>
+    <QuocTich>Hoa Kỳ</QuocTich>
+    <NamSinh>1952</NamSinh>
+    <TieuSu>Kỹ sư phần mềm nổi tiếng với bộ sách Clean Code và nguyên lý SOLID.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG12">
+    <TenTacGia>TS. Phạm Văn Khoa</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>1978</NamSinh>
+    <TieuSu>Giảng viên chuyên ngành Công nghệ phần mềm, C# và Công nghệ XML.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG13">
+    <TenTacGia>Martin Kleppmann</TenTacGia>
+    <QuocTich>Anh</QuocTich>
+    <NamSinh>1983</NamSinh>
+    <TieuSu>Nhà nghiên cứu hệ thống phân tán và kiến trúc dữ liệu quy mô lớn.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG14">
+    <TenTacGia>Fujiko F. Fujio</TenTacGia>
+    <QuocTich>Nhật Bản</QuocTich>
+    <NamSinh>1933</NamSinh>
+    <TieuSu>Họa sĩ manga huyền thoại, cha đẻ của bộ truyện tranh Doraemon.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG15">
+    <TenTacGia>Gosho Aoyama</TenTacGia>
+    <QuocTich>Nhật Bản</QuocTich>
+    <NamSinh>1963</NamSinh>
+    <TieuSu>Tác giả bộ truyện tranh trinh thám nổi tiếng Thám Tử Lừng Danh Conan.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG16">
+    <TenTacGia>Yuval Noah Harari</TenTacGia>
+    <QuocTich>Israel</QuocTich>
+    <NamSinh>1976</NamSinh>
+    <TieuSu>Sử gia và tác giả bộ sách bán chạy về lịch sử nhân loại Sapiens.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG17">
+    <TenTacGia>Stephen Hawking</TenTacGia>
+    <QuocTich>Anh</QuocTich>
+    <NamSinh>1942</NamSinh>
+    <TieuSu>Nhà vật lý lý thuyết và vũ trụ học kiệt xuất thế kỷ 20-21.</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG18">
+    <TenTacGia>Trần Thị Hạnh</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>2006</NamSinh>
+    <TieuSu>Trường ĐHSPKT</TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG19">
+    <TenTacGia>Nguyễn Thị Thục Quyên</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>2006</NamSinh>
+    <TieuSu></TieuSu>
+  </TacGia>
+  <TacGia maTacGia="TG20">
+    <TenTacGia>Đặng Thị Hương Trà</TenTacGia>
+    <QuocTich>Việt Nam</QuocTich>
+    <NamSinh>2006</NamSinh>
+    <TieuSu></TieuSu>
+  </TacGia>
+</DanhSachTacGia>
